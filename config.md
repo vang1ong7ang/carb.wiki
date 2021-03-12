@@ -8,7 +8,7 @@ to see the whole structure, go to the [code](https://github.com/vang1ong7ang/car
 
 ## sk
 
-the private key
+the private key in string format
 
 use the following command to generate a new private key
 
@@ -20,7 +20,13 @@ carb genkey
 
 ## listen
 
-the listen addresses in [multiaddr](https://github.com/multiformats/multiaddr) format
+a list of listen addresses in [multiaddr](https://github.com/multiformats/multiaddr) format
+
+use the following command to add new listen address (`/ip4/0.0.0.0/tcp/1234` as an example)
+
+```
+carb listen -address=/ip4/0.0.0.0/tcp/1234
+```
 
 ## relaymode
 
