@@ -25,7 +25,7 @@ a list of listen addresses in [multiaddr](https://github.com/multiformats/multia
 use the following command to add new listen address (`/ip4/0.0.0.0/tcp/1234` as an example)
 
 ```
-carb listen -address=/ip4/0.0.0.0/tcp/1234
+carb addlis -address=/ip4/0.0.0.0/tcp/1234
 ```
 
 ## relaymode
@@ -33,11 +33,27 @@ carb listen -address=/ip4/0.0.0.0/tcp/1234
 - `null`: never be a relay node
 - `[1]`: relay node
 
+use the following command to open relay mode
+
+```
+carb enablerelay
+```
+
 ## peer
 
 a list of seed peers
 
+use the following command to add peer 
 
+```
+carb addpeer -id=QmcnsPyNX9wffpDet4zeZ2shPXAjzk3VHxJZ8hNVe3NYBa -address=/ip4/8.8.8.8/tcp/5517
+```
+
+use the following command to show your peer id
+
+```
+carb showid
+```
 
 ## ext
 
