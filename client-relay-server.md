@@ -15,12 +15,16 @@
     "relaymode": null,
     "peer": [
         {
-            "id": "QmXk2RYimzPCtWcR3k59SuGhNEw8exkmRcBH2vsnWFJqHE",
-            "address": "/ip4/44.44.44.44/tcp/5517"
+            "id": "QmTk1RTQD7UMw8DPKpnCVycGtoe5xLugdCeZ2BJwcdjATW",
+            "address": "/ip4/66.66.66.66/tcp/5517"
+        },
+        {
+            "id": "QmTk1RTQD7UMw8DPKpnCVycGtoe5xLugdCeZ2BJwcdjATW",
+            "address": "/ip4/66.66.66.66/udp/5517/quic"
         },
         {
             "id": "QmXk2RYimzPCtWcR3k59SuGhNEw8exkmRcBH2vsnWFJqHE",
-            "address": "/ip4/44.44.44.44/udp/5517/quic"
+            "address": "/p2p/QmTk1RTQD7UMw8DPKpnCVycGtoe5xLugdCeZ2BJwcdjATW/p2p-circuit/p2p/QmXk2RYimzPCtWcR3k59SuGhNEw8exkmRcBH2vsnWFJqHE"
         }
     ],
     "ext": [
@@ -30,6 +34,15 @@
             "id": "pinger",
             "config": {
                 "Target": "QmXk2RYimzPCtWcR3k59SuGhNEw8exkmRcBH2vsnWFJqHE",
+                "TimeInterval": 1000000000
+            }
+        },
+        {
+            "enable": true,
+            "loglevel": 9,
+            "id": "pinger",
+            "config": {
+                "Target": "QmTk1RTQD7UMw8DPKpnCVycGtoe5xLugdCeZ2BJwcdjATW",
                 "TimeInterval": 1000000000
             }
         },
@@ -115,7 +128,16 @@
         "/ip4/0.0.0.0/udp/5517/quic"
     ],
     "relaymode": null,
-    "peer": null,
+    "peer": [
+        {
+            "id": "QmTk1RTQD7UMw8DPKpnCVycGtoe5xLugdCeZ2BJwcdjATW",
+            "address": "/ip4/66.66.66.66/tcp/5517"
+        },
+        {
+            "id": "QmTk1RTQD7UMw8DPKpnCVycGtoe5xLugdCeZ2BJwcdjATW",
+            "address": "/ip4/66.66.66.66/udp/5517/quic"
+        }
+    ],
     "ext": [
         {
             "enable": true,
