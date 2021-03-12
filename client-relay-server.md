@@ -101,3 +101,57 @@
     ]
 }
 ```
+
+# server config
+
+- address: `44.44.44.44`
+- peer id: `QmXk2RYimzPCtWcR3k59SuGhNEw8exkmRcBH2vsnWFJqHE`
+
+```json
+{
+    "sk": "CAASpgkwggSiAgEAAoIBAQCqNVMm3k5GUThxiS/Ghwbvz8L4SMf1iehJXmSH5J7GZSAOWX94GiDL/3Gb2Hzp1eeQVLhc9pBbQmzUcw7MqpSNCfCLtNxucD/H4AVGaTeyUKvOxA7OLmvquwmjKKSicEwzXVAaLCzOTHploPGg9M9frnvpklFB804SlcGGQfP83Q95pf0LMCks9Vva8YmnxUlw7jTjBSH1YUWkDaA2dMx67sNqx8rnMhSWuCRf8+vC9Uocdyx4TrYSWy/QJD2y75k8qm2nH0Nrze0UkI+Ajul3XcUggMvjYTRfcceG9CEx4aC5RYDhWWSuifH8mx+z7AyqSascs8VuD5cQNVwfdZYNAgMBAAECggEAGw6TA1C/fKoYoOO/9n0sex65zaI0NzIO/OrGbFvJaZxVtjI/8yWkJQmcU7vcT4ezYdw12oFPfVJX3oXTynErYCg+VtcPW3b4jJtt+z1qnyv3w8yi1d/HQ+8rnwYs9a2IT3n7680t6jV6F4G4J3ADLyCbjgu2Yxd8R7QKqX7+fCmdfVOi6OrNxR5QCkaZleNU2mOcOAFYs+s25Qd7vmUq4PjGdYoameTXwwRH3TfIjVKTXSf87FQXuSuUoxqN1C+/v0atpKOHodR3K693zbATyylvpU+sxD4CUZ5L69gclDsoEo1N4d81VKclAtW2nasWsCMAQ/u8gQWitp6A/oR+wQKBgQDc4n02eHAfsFDIlLgO2aBSvNKwue6ma5bNnkmKgcvvhFRxwYFFGThU+xR9QsG9Gk+Owbo3BNPibWzVIOBwawfElH08ksEVbZx7ePPz/HV/CXGPA5HlOPfx4Yaf9fUn3w+effQD9iykdPRQ5i04PmZ7X5v4psvUbAcrhZnCIpb6tQKBgQDFRGtcv7m6weMb+7QzMB5PkNvO+D9nTuqXE52iQ/I01RgMNeqqd6PmPW0HvzBemQpdirhi5Awyzve+7NCuAYoP81voHW5XiWuoJ+g0xeiHS+7L13U2353uHiroaSNU0wxJvvIidi5kbJYH2g+CO+4kD1Fw060Niv+hJzSNbjZM+QKBgCXTZ2vnjhPvJrZiuW5ZmFny2gXHoXXAYO/PVnqwpZLbz3Y3lAKYQgxTfvvAbdsLYWpqBJCddAeHg6av3Z+CxK7GWvf/ja80uSJv4R78McbSgC7khpyBd/xlCZ/lB9mPGmai3SG8i4KSQLCF6mKCVRx1kAkxzyAOa9/pHh6fu8ktAoGADQoUvrC9qiaeyH6+zpNjrYa5wNiP+FgzEYFubgdnvy5GxKfbtyDpaJKu3lA49kfPc5dz0LWaSNF9dtVYhef8JEnFzXYEkSy4PQlGRBbA5BCU3EyFpvbpDZBY7bvlZfn9WfKRNs3xCxpSYHp9g/JKL4ADth2H1tlVRGW/B4o9dKECgYAFHq91FAhW08ZaloT8s5a2rjqM8T1dBgKyqocBvIWdhPaL2x2si/MiMwteyBbDivoqq/o4J5xGndwoxHgQ4yvU4DqNtuYBC9KmUVez99vBySKYz5LTiWDZ1MpCHOrK3omUpBsOqwOX7/O0x02cw5oLF87IzSdsPmH6Tv4CPbycSA==",
+    "listen": [
+        "/ip4/0.0.0.0/tcp/5517",
+        "/ip4/0.0.0.0/udp/5517/quic"
+    ],
+    "relaymode": null,
+    "peer": null,
+    "ext": [
+        {
+            "enable": true,
+            "loglevel": 9,
+            "id": "commander",
+            "config": {
+                "Name": "python3",
+                "Args": [
+                    "-m",
+                    "http.server",
+                    "1080"
+                ]
+            }
+        },
+        {
+            "enable": true,
+            "loglevel": 9,
+            "id": "forwardtcp",
+            "config": {
+                "WhiteList": [
+                    "QmP8y3Z2J93Bka3rq2sdXRwwG9fKWmLwfkGpiHauSZqZuc"
+                ],
+                "ProtocolID": "simplehttpserver",
+                "To": "127.0.0.1:1080",
+                "IdleTimeout": 10000000000
+            }
+        },
+        {
+            "enable": true,
+            "loglevel": 9,
+            "id": "pinger",
+            "config": {
+                "Target": "QmTk1RTQD7UMw8DPKpnCVycGtoe5xLugdCeZ2BJwcdjATW",
+                "TimeInterval": 1000000000
+            }
+        }
+    ]
+}
+```
